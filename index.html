@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cafe Korner</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .hero {
+      background: url('https://source.unsplash.com/1600x800/?coffee,cafe') center/cover no-repeat;
+      color: white;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+      padding: 120px 20px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .menu-card img {
+      border-radius: 8px;
+      transition: transform 0.3s;
+    }
+    .menu-card img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background-color: #2c2c2c;
+      color: #ddd;
+      padding: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Cafe Korner</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <h1>Welcome to Cafe Korner</h1>
+      <p class="lead">Your perfect corner for coffee, comfort, and conversation.</p>
+      <a href="#menu" class="btn btn-light btn-lg mt-3">Explore Menu</a>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="mb-4">Our Specialties</h2>
+      <div class="row g-4">
+        <div class="col-md-4 menu-card">
+          <img src="latte.jpeg" class="img-fluid shadow" alt="Latte">
+          <h5 class="mt-3">Classic Latte</h5>
+          <p>Creamy and smooth, made with freshly brewed espresso.</p>
+        </div>
+        <div class="col-md-4 menu-card">
+          <img src="cake.jpeg" class="img-fluid shadow" alt="Dessert">
+          <h5 class="mt-3">Chocolate Cake</h5>
+          <p>Rich and moist, perfect for your sweet cravings.</p>
+        </div>
+        <div class="col-md-4 menu-card">
+          <img src="sandwitch.jpeg" class="img-fluid shadow" alt="Sandwich">
+          <h5 class="mt-3">Grilled Sandwich</h5>
+          <p>Fresh ingredients, toasted to perfection for a hearty bite.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="cafe.jpeg" class="img-fluid rounded shadow" alt="Cafe Interior" width="500px">
+        </div>
+        <div class="col-md-6">
+          <h2>About Cafe Korner</h2>
+          <p>
+            At Cafe Korner, we believe every cup of coffee tells a story. Located in the heart of the city, our cozy cafe offers the perfect ambiance for work, relaxation, or catching up with friends.
+          </p>
+          <p>
+            We use premium coffee beans, locally sourced ingredients, and a passion for hospitality to give you an unforgettable experience.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Get in Touch</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Your Name">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="Your Email">
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Your Message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-0">© 2025 Cafe Korner | Brewed with ❤️</p>
+      <div class="mt-2">
+        <a href="#" class="text-light mx-2"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-light mx-2"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-light mx-2"><i class="bi bi-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
